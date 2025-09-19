@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mantenimiento y Clonación de Equipos | Soporte Informático clonanet</title>
+  <meta name="description" content="Servicios de mantenimiento, restauración y clonación de equipos de cómputo. Diagnóstico, optimización, recuperación de sistema y clonación de discos.">
+  <style>
+    :root{
+      --bg:#7f9dce; /* dark navy */
+      --card:#658cda;
+      --accent:#f8780f;
+      --muted:#d2d7df;
+      --glass: rgba(241, 158, 80, 0.884);
+      --radius:14px;
+      --maxw:1100px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#071122);color:#e6eef6;line-height:1.5}
+    
+    .wrap{max-width:var(--maxw);margin:32px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#a4d5f1);display:grid;place-items:center;font-weight:700;color:rgb(99, 158, 218);box-shadow:0 6px 20px rgba(0,0,0,0.6)}
+    nav a{color:var(--muted);text-decoration:none;margin-left:14px}
+    nav a:hover{color:var(--accent)}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;margin-top:20px;align-items:center}
+    .hero-card{background:var(--card);border-radius:var(--radius);padding:28px;box-shadow:0 10px 30px rgba(102, 123, 219, 0.6)}
+    h1{margin:0 0 8px;font-size:28px}
+    p.lead{color:var(--muted);margin:0 0 18px}
+    .cta{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:rgb(43, 120, 196);font-weight:600;text-decoration:none}
+    .tiny{color:var(--muted);font-size:13px}
+
+    /* Services */
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+    .service{background:var(--glass);padding:18px;border-radius:12px;backdrop-filter: blur(6px);min-height:150px}
+    .s-ico{width:54px;height:54px;border-radius:10px;background:linear-gradient(135deg,#072033, #9c5411);display:grid;place-items:center;margin-bottom:12px}
+    .service h3{margin:0 0 8px}
+    .service p{color:var(--muted);margin:0}
+
+    /* How it works */
+    .how{display:flex;gap:18px;align-items:stretch;margin-top:22px}
+    .steps{flex:1;background:linear-gradient(180deg,rgba(255, 255, 255, 0.212),transparent);padding:18px;border-radius:12px}
+    .step{display:flex;gap:12px;align-items:flex-start;margin-bottom:12px}
+    .step .num{width:36px;height:36px;border-radius:9px;background:rgba(211, 90, 20, 0.719);display:grid;place-items:center;color:var(--accent);font-weight:700}
+
+    /* Contact */
+    .contact{background:var(--card);padding:18px;border-radius:12px}
+    form{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    form input, form textarea{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px;border-radius:8px;color:inherit}
+    form textarea{grid-column:1/ -1;min-height:110px}
+    .btn{grid-column:1/ -1;display:inline-block;padding:12px;border-radius:10px;background:var(--accent);color:#012;text-align:center;text-decoration:none;font-weight:600}
+
+    footer{margin-top:26px;padding:12px;border-top:1px solid rgba(231, 111, 13, 0.856);color:var(--muted);font-size:14px}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .services{grid-template-columns:1fr}
+      form{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">SI</div>
+        <div>
+          <strong>Soporte Informático</strong><br>
+          <span class="tiny">Mantenimiento · Restauración · Clonación</span>
+        </div>
+      </div>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#como">Cómo funciona</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Servicio profesional de mantenimiento y clonación</h1>
+        <p class="lead">Diagnóstico rápido, restauración del sistema, clonación segura de discos y optimización para que tu equipo funcione como nuevo.</p>
+        <a class="cta" href="#contacto">Solicitar presupuesto</a>
+
+        <div class="services" id="servicios" style="margin-top:18px">
+          <article class="service">
+            <div class="s-ico" aria-hidden>
+              <!-- Icono mantenimiento (inline svg) -->
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2v3" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M19 5.5L17.6 7.1" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M22 12h-3" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M19 18.5L17.6 16.9" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 22v-3" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M5 18.5L6.4 16.9" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M2 12h3" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M5 5.5L6.4 7.1" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="12" cy="12" r="3.2" stroke="white" stroke-width="1.6"/>
+              </svg>
+            </div>
+            <h3>Mantenimiento</h3>
+            <p>Actualizaciones, limpieza física y optimización del sistema para maximizar vida útil y rendimiento.</p>
+          </article>
+
+          <article class="service">
+            <div class="s-ico" aria-hidden>
+              <!-- Icono restauración -->
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M21 12a9 9 0 1 0-2.6 6.1" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M21 3v6h-6" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Restauración</h3>
+            <p>Recuperamos el sistema a un estado estable: reparación de arranque, recuperación de archivos y reinstalación segura.</p>
+          </article>
+
+          <article class="service">
+            <div class="s-ico" aria-hidden>
+              <!-- Icono clonación -->
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="4" width="20" height="14" rx="2" stroke="white" stroke-width="1.6"/>
+                <path d="M7 20v-2" stroke="white" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M17 20v-2" stroke="white" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M9 9h6" stroke="white" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Clonación</h3>
+            <p>Clonado sector a sector y migración a SSD con verificación de integridad (MD5/sha cuando se requiere).</p>
+          </article>
+        </div>
+      </div>
+
+      <aside style="display:grid;place-items:center">
+        <div style="background:linear-gradient(180deg,#d47c2a, #378dbb);padding:18px;border-radius:12px;box-shadow:0 12px 40px rgba(230, 115, 8, 0.6);width:100%">
+          <!-- Imagen ilustrativa (inline SVG) -->
+          <svg viewBox="0 0 600 400" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustración técnico reparando laptop">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0" stop-color="#00c2a8"/>
+                <stop offset="1" stop-color="#4dd6c1"/>
+              </linearGradient>
+            </defs>
+            <rect width="600" height="400" rx="14" fill="#071825" />
+            <g transform="translate(70,40)">
+              <rect x="0" y="0" width="460" height="260" rx="10" fill="#0b1520"/>
+              <rect x="20" y="20" width="420" height="120" rx="8" fill="#051825"/>
+              <rect x="30" y="160" width="120" height="80" rx="6" fill="#052a33"/>
+              <circle cx="380" cy="200" r="48" fill="url(#g1)" opacity="0.95"/>
+              <text x="60" y="80" fill="#9fdace" font-size="20">Mantenimiento &amp; Clonación</text>
+              <text x="60" y="110" fill="#7fbfbd" font-size="14">Diagnóstico • Restauración • Migración a SSD</text>
+            </g>
+          </svg>
+        </div>
+      </aside>
+    </section>
+
+    <section class="how" id="como">
+      <div class="steps">
+        <h3>Cómo trabajamos</h3>
+        <div class="step"><div class="num">1</div><div><strong>Diagnóstico gratuito</strong><div class="tiny">Evaluamos fallas, tiempos y presupuesto sin costo inicial.</div></div></div>
+        <div class="step"><div class="num">2</div><div><strong>Propuesta clara</strong><div class="tiny">Explicamos el procedimiento, piezas necesarias (si aplica) y tiempo estimado.</div></div></div>
+        <div class="step"><div class="num">3</div><div><strong>Trabajo certificado</strong><div class="tiny">Respaldo y clonación antes de cambios importantes; pruebas post-servicio.</div></div></div>
+        <div class="step"><div class="num">4</div><div><strong>Garantía</strong><div class="tiny">Soporte posterior a la reparación por 30 días (varía según servicio).</div></div></div>
+      </div>
+
+      <div class="contact" id="contacto">
+        <h3>Contacto rápido</h3>
+        <form onsubmit="event.preventDefault();alert('Formulario simulado: en un sitio real esto enviaría los datos.');">
+          <input type="text" name="nombre" placeholder="Nombre completo" required>
+          <input type="text" name="telefono" placeholder="Teléfono/WhatsApp" required>
+          <input type="email" name="email" placeholder="Correo electrónico" required>
+          <input type="text" name="equipo" placeholder="Equipo / Modelo (ej. Laptop Dell XPS 13)">
+          <textarea name="mensaje" placeholder="Describe el problema o servicio requerido"></textarea>
+          <button class="btn" type="submit">Enviar solicitud</button>
+        </form>
+
+        <div style="margin-top:12px;color:var(--muted);font-size:13px">
+          <div><strong>Tel:</strong> +57 300 2336780</div>
+          <div><strong>Email:</strong> clonanet@gmail.com</div>
+          <div class="tiny">Horario: Lun-Vie 9:00–6:00</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Soporte Informático — Servicios de mantenimiento, restauración y clonación. | Hecho con cariño.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
